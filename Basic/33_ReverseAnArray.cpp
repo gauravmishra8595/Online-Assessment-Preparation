@@ -1,0 +1,14 @@
+#include<iostream>
+#include <vector>
+using namespace std;
+int main(){
+    int n;
+    cin >> n;
+    vector<long long> a(n);
+    for(auto &x :a){
+        cin >> x;
+    }
+    for (int i = n - 1; i >= 0;i--){
+        cout << a[i] << (i ? " " : "\n");
+    }
+}
